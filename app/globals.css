@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  font-family: var(--font-leiko), Georgia, "Times New Roman", serif;
+  background: #fefbf9;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #eadbc2;
+  color: #151d18;
+}
+
+.testimonial-stage {
+  position: relative;
+}
+
+.testimonial-item {
+  animation: testimonial-item-cycle 20s infinite both;
+  animation-delay: var(--item-delay);
+  inset: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.testimonial-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.testimonial-word {
+  animation: testimonial-word-cycle 20s infinite both;
+  animation-delay: var(--word-delay);
+  display: inline-block;
+  margin-right: 0.24em;
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: opacity, transform;
+}
+
+.testimonial-credit {
+  animation: testimonial-credit-cycle 20s infinite both;
+  animation-delay: var(--item-delay);
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+@keyframes testimonial-item-cycle {
+  0%,
+  22% {
+    opacity: 1;
+  }
+
+  25%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes testimonial-word-cycle {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  4%,
+  25% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  25.01%,
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+
+@keyframes testimonial-credit-cycle {
+  0%,
+  6% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  9%,
+  25% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  25.01%,
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-credit,
+  .testimonial-item,
+  .testimonial-word {
+    animation: none;
+  }
+
+  .testimonial-item:first-child,
+  .testimonial-item:first-child .testimonial-credit,
+  .testimonial-item:first-child .testimonial-word {
+    opacity: 1;
+    transform: none;
+  }
+}
