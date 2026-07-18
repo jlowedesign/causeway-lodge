@@ -71,7 +71,7 @@ export default function Home() {
         />
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#fefbf9_0%,rgba(254,251,249,0.72)_48%,rgba(254,251,249,0.4)_100%)]" />
 
-        <header className="mx-auto flex max-w-7xl items-center">
+        <header className="mx-auto flex max-w-7xl items-center justify-center md:justify-start">
           <a
             href="/"
             className="block w-[190px] outline-none focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45] sm:w-[240px]"
@@ -86,13 +86,13 @@ export default function Home() {
           </a>
         </header>
 
-        <div className="pointer-events-none absolute inset-x-5 top-1/2 -translate-y-1/2 sm:inset-x-8 lg:inset-x-12">
+        <div className="pointer-events-none absolute inset-x-5 top-1/2 -translate-y-1/2 text-center sm:inset-x-8 md:text-left lg:inset-x-12">
           <div className="mx-auto max-w-7xl">
             <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#d86a45] sm:text-sm">
               New website coming soon
             </p>
             <div
-              className="testimonial-stage mt-5 h-[13.5rem] w-full max-w-5xl overflow-hidden text-[clamp(1.45rem,5.8vw,2.25rem)] leading-[1.15] text-[#253026] sm:h-[15.5rem] sm:text-4xl md:text-5xl lg:h-[17rem] lg:text-6xl"
+              className="testimonial-stage mx-auto mt-5 h-[13.5rem] w-full max-w-5xl overflow-hidden text-[clamp(1.15rem,5vw,2.25rem)] leading-[1.15] text-[#253026] sm:h-[15.5rem] sm:text-4xl md:mx-0 md:text-5xl lg:h-[17rem] lg:text-6xl"
               aria-label="Guest testimonial highlights"
             >
               {testimonials.map((testimonial, testimonialIndex) => {
@@ -135,45 +135,58 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="absolute inset-x-5 bottom-24 sm:inset-x-8 lg:inset-x-12">
+        <div className="absolute inset-x-5 bottom-28 text-center sm:inset-x-8 md:bottom-24 md:text-left lg:inset-x-12">
           <div className="mx-auto max-w-7xl">
-          <p className="mt-6 max-w-xl text-base leading-7 text-[#253026]/68 sm:text-lg">
-            While our new website is being prepared, call us to arrange your
-            stay at Causeway Lodge.
-          </p>
+            <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-[#253026]/68 sm:text-lg md:mx-0">
+              While our new website is being prepared, call us to arrange your
+              stay at Causeway Lodge.
+            </p>
 
-          <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <a
-              href={phoneHref}
-              className="inline-flex min-h-14 items-center justify-center rounded-full bg-[#253026] px-7 text-base font-semibold text-[#fefbf9] shadow-[0_18px_45px_rgba(37,48,38,0.18)] outline-none transition hover:bg-[#d86a45] focus-visible:ring-2 focus-visible:ring-[#d86a45] focus-visible:ring-offset-4 focus-visible:ring-offset-[#fefbf9]"
-              aria-label="Call to book your stay at Causeway Lodge"
-            >
-              Call to book
-            </a>
-            <a
-              href={phoneHref}
-              className="text-lg font-semibold text-[#253026] outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
-              aria-label="Call us on 07735 961846"
-            >
-              {phoneDisplay}
-            </a>
-          </div>
+            <div className="mt-7 flex flex-col items-center gap-4 md:mt-9 md:flex-row">
+              <a
+                href={phoneHref}
+                className="inline-flex min-h-14 items-center justify-center rounded-full bg-[#253026] px-7 text-base font-semibold text-[#fefbf9] shadow-[0_18px_45px_rgba(37,48,38,0.18)] outline-none transition hover:bg-[#d86a45] focus-visible:ring-2 focus-visible:ring-[#d86a45] focus-visible:ring-offset-4 focus-visible:ring-offset-[#fefbf9]"
+                aria-label="Call to book your stay at Causeway Lodge"
+              >
+                Call to book
+              </a>
+              <a
+                href={phoneHref}
+                className="text-lg font-semibold text-[#253026] outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
+                aria-label="Call us on 07735 961846"
+              >
+                {phoneDisplay}
+              </a>
+            </div>
           </div>
         </div>
 
-        <footer className="absolute inset-x-5 bottom-5 mx-auto flex max-w-7xl justify-end text-right text-xs text-[#253026]/54 sm:inset-x-8 lg:inset-x-12">
-          <p>
-            &copy; {currentYear} Causeway Lodge
-            <span className="mx-2 text-[#253026]/28">|</span>
-            Website by{" "}
-            <a
-              href="https://johnnylowe.design"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-[#253026]/72 outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
-            >
-              Johnny Lowe Design
-            </a>
+        <footer className="absolute inset-x-5 bottom-5 mx-auto flex max-w-7xl justify-center text-center text-xs text-[#253026]/54 sm:inset-x-8 md:justify-end md:text-right lg:inset-x-12">
+          <p className="flex flex-col gap-1 md:block">
+            <span>&copy; {currentYear} Causeway Lodge</span>
+            <span className="hidden md:inline">
+              <span className="mx-2 text-[#253026]/28">|</span>
+              Website by{" "}
+              <a
+                href="https://johnnylowe.design"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#253026]/72 outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
+              >
+                Johnny Lowe Design
+              </a>
+            </span>
+            <span className="md:hidden">
+              Website by{" "}
+              <a
+                href="https://johnnylowe.design"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#253026]/72 outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
+              >
+                Johnny Lowe Design
+              </a>
+            </span>
           </p>
         </footer>
       </section>
