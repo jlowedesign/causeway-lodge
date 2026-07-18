@@ -51,10 +51,16 @@ img {
   animation: testimonial-word-cycle 20s infinite both;
   animation-delay: var(--word-delay);
   display: inline-block;
-  margin-right: 0.24em;
+  margin-right: 0.14em;
   opacity: 0;
   transform: translateY(20px);
   will-change: opacity, transform;
+}
+
+@media (min-width: 640px) {
+  .testimonial-word {
+    margin-right: 0.24em;
+  }
 }
 
 .testimonial-credit {

@@ -9,7 +9,7 @@ const phoneHref = "tel:07735961846";
 
 const testimonials = [
   {
-    lines: ["The room, service and location", "were definitely a five."],
+    lines: ["Room, service, location", "were definitely a five."],
     name: "Mark Robinson"
   },
   {
@@ -17,11 +17,11 @@ const testimonials = [
     name: "Patrick Kelley"
   },
   {
-    lines: ["The perfect place to stay.", "Everything exceeded expectations."],
+    lines: ["The perfect place to stay.", "Exceeded expectations."],
     name: "Jessica Hirschi"
   },
   {
-    lines: ["Beautiful décor, wonderfully", "comfortable and welcoming."],
+    lines: ["Beautiful décor and", "wonderfully welcoming."],
     name: "Amie Novosel"
   }
 ];
@@ -86,13 +86,13 @@ export default function Home() {
           </a>
         </header>
 
-        <div className="pointer-events-none absolute inset-x-5 top-1/2 -translate-y-1/2 text-center sm:inset-x-8 md:text-left lg:inset-x-12">
+        <div className="pointer-events-none absolute inset-x-3 top-1/2 -translate-y-1/2 text-center sm:inset-x-8 md:text-left lg:inset-x-12">
           <div className="mx-auto max-w-7xl">
             <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#d86a45] sm:text-sm">
               New website coming soon
             </p>
             <div
-              className="testimonial-stage mx-auto mt-5 h-[13.5rem] w-full max-w-5xl overflow-hidden text-[clamp(1.15rem,5vw,2.25rem)] leading-[1.15] text-[#253026] sm:h-[15.5rem] sm:text-4xl md:mx-0 md:text-5xl lg:h-[17rem] lg:text-6xl"
+              className="testimonial-stage mx-auto mt-5 h-[17.25rem] w-full max-w-5xl overflow-hidden text-[clamp(1.65rem,6.65vw,1.95rem)] leading-[1.12] text-[#253026] sm:h-[16.5rem] sm:text-5xl md:mx-0 md:text-6xl lg:h-[18.5rem] lg:text-7xl"
               aria-label="Guest testimonial highlights"
             >
               {testimonials.map((testimonial, testimonialIndex) => {
