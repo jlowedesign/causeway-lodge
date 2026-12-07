@@ -168,23 +168,23 @@ export default function Home() {
               <span className="mx-2 text-[#253026]/28">|</span>
               Website by{" "}
               <a
-                href="https://johnnylowe.design"
+                href="https://www.lowedesign.io"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-[#253026]/72 outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
               >
-                Johnny Lowe Design
+                Lowe Design
               </a>
             </span>
             <span className="md:hidden">
               Website by{" "}
               <a
-                href="https://johnnylowe.design"
+                href="https://www.lowedesign.io"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-[#253026]/72 outline-none transition hover:text-[#d86a45] focus-visible:rounded focus-visible:ring-2 focus-visible:ring-[#d86a45]"
               >
-                Johnny Lowe Design
+                Lowe Design
               </a>
             </span>
           </p>
